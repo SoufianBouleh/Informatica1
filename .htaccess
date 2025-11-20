@@ -1,0 +1,16 @@
+# Options -Indexes
+#genera forbidden (se non c'è index vuoto)
+
+
+#<File .env>
+<Files .env*>
+  Order allow,deny
+  Demy from all
+</Files>
+
+# <Directory .git>
+#   Order allow,deny
+#   Demy from all
+# </Directory>
+
+RedirectMatch 404 /\.git  #la cartella git esiste ma gli idoc 404 se lo cerca uno
